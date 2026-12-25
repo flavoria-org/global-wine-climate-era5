@@ -1,0 +1,631 @@
+region,name,hemisphere,year,gdd_c,rain_mm,harvest_rain_mm,heat_days_gt35
+barossa,Barossa Valley,SH,1995,1800.7,171.4,58.9,7
+barossa,Barossa Valley,SH,1996,1608.5,189.7,40.5,3
+barossa,Barossa Valley,SH,1997,1739.5,123.9,4,13
+barossa,Barossa Valley,SH,1998,1709.3,267.8,70.5,9
+barossa,Barossa Valley,SH,1999,1756.7,211.8,64.5,11
+barossa,Barossa Valley,SH,2000,1840.1,285.2,66.5,15
+barossa,Barossa Valley,SH,2001,2022.7,144.5,34.3,18
+barossa,Barossa Valley,SH,2002,1511.3,144.7,17,4
+barossa,Barossa Valley,SH,2003,1845.6,142,36.3,9
+barossa,Barossa Valley,SH,2004,1828,138.3,28.1,13
+barossa,Barossa Valley,SH,2005,1829.3,166.4,16.1,8
+barossa,Barossa Valley,SH,2006,1864.2,247.2,60.1,7
+barossa,Barossa Valley,SH,2007,2036.4,233.9,106.3,10
+barossa,Barossa Valley,SH,2008,1973.3,143,27.6,17
+barossa,Barossa Valley,SH,2009,1854.5,224.1,66.8,11
+barossa,Barossa Valley,SH,2010,2074.3,206.9,73.4,8
+barossa,Barossa Valley,SH,2011,1768.2,297.8,64.5,6
+barossa,Barossa Valley,SH,2012,1912.5,166.9,19.8,5
+barossa,Barossa Valley,SH,2013,2040.2,105.2,50.4,12
+barossa,Barossa Valley,SH,2014,1912.1,199.1,72.4,15
+barossa,Barossa Valley,SH,2015,1859.4,199.3,73.1,10
+barossa,Barossa Valley,SH,2016,2177.7,153.3,68.0,6
+barossa,Barossa Valley,SH,2017,1849.8,247.0,33.8,9
+barossa,Barossa Valley,SH,2018,2138.6,96.6,15.8,15
+barossa,Barossa Valley,SH,2019,2090.9,104.6,17.9,16
+barossa,Barossa Valley,SH,2020,1855.0,156.9,73.2,4
+barossa,Barossa Valley,SH,2021,1821.5,141.6,23.6,5
+barossa,Barossa Valley,SH,2022,1835.5,216.9,32.5,3
+barossa,Barossa Valley,SH,2023,1674.4,341.0,57.8,8
+barossa,Barossa Valley,SH,2024,1832.6,174.4,24.1,12
+bordeaux,Bordeaux,NH,1995,1804.5,279.2,92.3,3
+bordeaux,Bordeaux,NH,1996,1585.9,430.5,116.7,1
+bordeaux,Bordeaux,NH,1997,1826.5,457.8,49,0
+bordeaux,Bordeaux,NH,1998,1630.7,420.7,170.2,6
+bordeaux,Bordeaux,NH,1999,1790.7,566.7,227.1,1
+bordeaux,Bordeaux,NH,2000,1687.5,489.1,132.5,0
+bordeaux,Bordeaux,NH,2001,1722.5,390.9,117.8,3
+bordeaux,Bordeaux,NH,2002,1587.3,461.9,115.4,0
+bordeaux,Bordeaux,NH,2003,1997.7,443.4,163,14
+bordeaux,Bordeaux,NH,2004,1731.1,388.4,105.8,1
+bordeaux,Bordeaux,NH,2005,1871.4,320,97.5,4
+bordeaux,Bordeaux,NH,2006,1934.2,469.8,154.9,3
+bordeaux,Bordeaux,NH,2007,1656.4,410.1,58.6,1
+bordeaux,Bordeaux,NH,2008,1531.5,541.9,152.2,1
+bordeaux,Bordeaux,NH,2009,1793.3,411,77.2,4
+bordeaux,Bordeaux,NH,2010,1677.5,352.7,142.5,3
+bordeaux,Bordeaux,NH,2011,1948.6,261.7,67.4,2
+bordeaux,Bordeaux,NH,2012,1724.5,507.6,154.5,6
+bordeaux,Bordeaux,NH,2013,1666.8,484.8,155.2,2
+bordeaux,Bordeaux,NH,2014,1794.8,383.6,54.6,1
+bordeaux,Bordeaux,NH,2015,1760.0,386.4,108.1,2
+bordeaux,Bordeaux,NH,2016,1684.6,304.0,70.8,8
+bordeaux,Bordeaux,NH,2017,1837.4,378.1,76.7,3
+bordeaux,Bordeaux,NH,2018,1933.0,434.5,76.3,5
+bordeaux,Bordeaux,NH,2019,1845.8,391.5,123.2,5
+bordeaux,Bordeaux,NH,2020,1860.1,660.5,219.5,7
+bordeaux,Bordeaux,NH,2021,1634.9,459.3,102.4,1
+bordeaux,Bordeaux,NH,2022,2212.8,401.5,118.7,15
+bordeaux,Bordeaux,NH,2023,2075.6,515.9,216.3,7
+bordeaux,Bordeaux,NH,2024,1639.9,634.5,258.4,2
+bourgogne,Burgundy,NH,1995,1379.3,517.1,161.1,1
+bourgogne,Burgundy,NH,1996,1180.5,437.5,94.3,0
+bourgogne,Burgundy,NH,1997,1473.2,395.8,83.3,0
+bourgogne,Burgundy,NH,1998,1337.9,598.3,212.7,4
+bourgogne,Burgundy,NH,1999,1489.2,564.8,191,0
+bourgogne,Burgundy,NH,2000,1447.3,519.2,161.2,0
+bourgogne,Burgundy,NH,2001,1393.3,558.7,159.1,0
+bourgogne,Burgundy,NH,2002,1373.7,450,153.6,0
+bourgogne,Burgundy,NH,2003,1811.7,437.2,187.9,15
+bourgogne,Burgundy,NH,2004,1422.2,454.9,149.6,0
+bourgogne,Burgundy,NH,2005,1565.3,451.1,132.2,1
+bourgogne,Burgundy,NH,2006,1639.2,513.4,160,4
+bourgogne,Burgundy,NH,2007,1436.4,482.4,69.7,0
+bourgogne,Burgundy,NH,2008,1293,633,199.1,0
+bourgogne,Burgundy,NH,2009,1536.8,451.4,96.8,2
+bourgogne,Burgundy,NH,2010,1332.2,506.6,149.5,0
+bourgogne,Burgundy,NH,2011,1571.8,369.8,83.2,2
+bourgogne,Burgundy,NH,2012,1469.8,602.9,183.2,4
+bourgogne,Burgundy,NH,2013,1408.7,671.4,200.8,1
+bourgogne,Burgundy,NH,2014,1467.4,464.1,157.1,0
+bourgogne,Burgundy,NH,2015,1580.9,452.4,180.9,13
+bourgogne,Burgundy,NH,2016,1396.2,630.4,105.7,1
+bourgogne,Burgundy,NH,2017,1535.0,364.1,59.7,1
+bourgogne,Burgundy,NH,2018,1818.6,306.5,71.1,7
+bourgogne,Burgundy,NH,2019,1659.9,375.9,128.7,5
+bourgogne,Burgundy,NH,2020,1674.2,427.8,200.1,9
+bourgogne,Burgundy,NH,2021,1332.9,576.7,139.4,0
+bourgogne,Burgundy,NH,2022,1814.7,569.8,202.6,4
+bourgogne,Burgundy,NH,2023,1805.4,544.0,216.8,5
+bourgogne,Burgundy,NH,2024,1451.0,739.4,283.0,0
+champagne,Champagne,NH,1995,1263.6,405.5,129.4,1
+champagne,Champagne,NH,1996,977.1,353.4,96.1,0
+champagne,Champagne,NH,1997,1224.8,414.7,65.1,0
+champagne,Champagne,NH,1998,1146.9,514.9,212.5,3
+champagne,Champagne,NH,1999,1329.1,433.2,142.8,0
+champagne,Champagne,NH,2000,1201.5,545.5,179.7,0
+champagne,Champagne,NH,2001,1229,540.9,145.3,0
+champagne,Champagne,NH,2002,1161.1,421.4,133.5,0
+champagne,Champagne,NH,2003,1458.6,360,80.6,9
+champagne,Champagne,NH,2004,1200.8,371.6,61.8,0
+champagne,Champagne,NH,2005,1393.8,378.4,88,0
+champagne,Champagne,NH,2006,1499,440.8,105.1,2
+champagne,Champagne,NH,2007,1253.4,465.8,82,0
+champagne,Champagne,NH,2008,1149.2,517.4,119.8,0
+champagne,Champagne,NH,2009,1298.6,399.1,72.1,0
+champagne,Champagne,NH,2010,1190.9,426.9,105.3,0
+champagne,Champagne,NH,2011,1343.8,326.8,66.7,0
+champagne,Champagne,NH,2012,1203.5,554.7,145.8,2
+champagne,Champagne,NH,2013,1259.5,467.1,159.9,0
+champagne,Champagne,NH,2014,1325,460.3,116.1,1
+champagne,Champagne,NH,2015,1284.4,363.2,141.2,3
+champagne,Champagne,NH,2016,1294.3,495.9,79.6,3
+champagne,Champagne,NH,2017,1346.4,415.8,140.3,0
+champagne,Champagne,NH,2018,1666.8,297.4,63.6,5
+champagne,Champagne,NH,2019,1421.2,421.4,150.7,3
+champagne,Champagne,NH,2020,1559.1,335.8,189.5,8
+champagne,Champagne,NH,2021,1225.8,551.6,140.5,0
+champagne,Champagne,NH,2022,1609.2,452.1,179.2,3
+champagne,Champagne,NH,2023,1545.1,573.0,184.2,0
+champagne,Champagne,NH,2024,1351.8,656.9,195.2,1
+douro,Douro,NH,1995,1748.6,262.7,106.6,1
+douro,Douro,NH,1996,1533.2,255.9,70.5,0
+douro,Douro,NH,1997,1635.2,471.9,153.5,0
+douro,Douro,NH,1998,1554.8,394.8,142.8,2
+douro,Douro,NH,1999,1524.4,515.8,288.3,0
+douro,Douro,NH,2000,1464.8,414.1,92.1,0
+douro,Douro,NH,2001,1581.7,314.9,158.9,0
+douro,Douro,NH,2002,1455.5,374.1,256.6,0
+douro,Douro,NH,2003,1687.7,410.6,192.8,4
+douro,Douro,NH,2004,1618.3,313.4,164.3,0
+douro,Douro,NH,2005,1745.3,319.2,208,0
+douro,Douro,NH,2006,1778.6,436.4,300.3,2
+douro,Douro,NH,2007,1472.2,260.5,59.1,1
+douro,Douro,NH,2008,1366.9,336.1,81.6,0
+douro,Douro,NH,2009,1648.7,225.7,102.1,0
+douro,Douro,NH,2010,1671.7,315.9,157.4,1
+douro,Douro,NH,2011,1763.5,269.8,127.4,0
+douro,Douro,NH,2012,1465.2,321.2,130.2,1
+douro,Douro,NH,2013,1644,296.7,192.3,6
+douro,Douro,NH,2014,1657.9,361.3,174.6,0
+douro,Douro,NH,2015,1701.3,341.6,182.2,0
+douro,Douro,NH,2016,1684.1,431.8,96.7,3
+douro,Douro,NH,2017,1879.2,142.0,26.3,0
+douro,Douro,NH,2018,1693.0,289.9,59.9,4
+douro,Douro,NH,2019,1604.3,269.0,90.2,0
+douro,Douro,NH,2020,1734.6,328.7,153.7,2
+douro,Douro,NH,2021,1545.0,327.4,145.5,0
+douro,Douro,NH,2022,1981.1,330.1,188.5,12
+douro,Douro,NH,2023,1835.7,450.1,279.8,4
+douro,Douro,NH,2024,1670.1,357.6,181.4,3
+jerez,Jerez,NH,1995,2735.4,55.2,9.8,20
+jerez,Jerez,NH,1996,2591.8,246.9,76.4,3
+jerez,Jerez,NH,1997,2643.6,209.1,103.7,5
+jerez,Jerez,NH,1998,2588,123.6,48,21
+jerez,Jerez,NH,1999,2631.7,220.2,187.7,9
+jerez,Jerez,NH,2000,2660.1,260.9,48.9,19
+jerez,Jerez,NH,2001,2740.8,231.9,190.7,9
+jerez,Jerez,NH,2002,2499.4,189.7,115.9,12
+jerez,Jerez,NH,2003,2805.2,306.6,235.4,22
+jerez,Jerez,NH,2004,2736.6,237.8,92.1,16
+jerez,Jerez,NH,2005,2826.2,111.2,76.1,18
+jerez,Jerez,NH,2006,2880.8,268.2,184.3,29
+jerez,Jerez,NH,2007,2572.6,192.4,64.9,10
+jerez,Jerez,NH,2008,2600.7,290.9,145.8,7
+jerez,Jerez,NH,2009,2788,77.9,37.7,24
+jerez,Jerez,NH,2010,2749.4,185.8,81.2,35
+jerez,Jerez,NH,2011,2934.1,172.2,73,17
+jerez,Jerez,NH,2012,2679.8,255.6,171.8,16
+jerez,Jerez,NH,2013,2684.6,147,92.2,21
+jerez,Jerez,NH,2014,2702.5,168.9,87.5,8
+jerez,Jerez,NH,2015,2835.3,191.3,150.8,22
+jerez,Jerez,NH,2016,2788.0,254.8,84.7,26
+jerez,Jerez,NH,2017,2951.3,128.0,41.2,25
+jerez,Jerez,NH,2018,2562.0,249.4,119.3,19
+jerez,Jerez,NH,2019,2608.1,70.7,32.9,5
+jerez,Jerez,NH,2020,2735.8,139.7,40.4,16
+jerez,Jerez,NH,2021,2721.7,94.9,48.9,8
+jerez,Jerez,NH,2022,2845.2,83.2,19.8,23
+jerez,Jerez,NH,2023,2955.5,188.3,109.0,22
+jerez,Jerez,NH,2024,2681.4,202.8,183.3,11
+kakheti,Kakheti,NH,1995,1507,385.6,88.4,0
+kakheti,Kakheti,NH,1996,1469.4,595.6,142.3,0
+kakheti,Kakheti,NH,1997,1531.7,500.5,106.5,0
+kakheti,Kakheti,NH,1998,1839.2,313,59.4,2
+kakheti,Kakheti,NH,1999,1610.6,454.8,127.1,6
+kakheti,Kakheti,NH,2000,1771.6,353.1,187.6,6
+kakheti,Kakheti,NH,2001,1650,365.9,46.2,6
+kakheti,Kakheti,NH,2002,1603.9,601.4,88.7,0
+kakheti,Kakheti,NH,2003,1483.8,507.6,180.1,0
+kakheti,Kakheti,NH,2004,1553.3,425.9,111.3,0
+kakheti,Kakheti,NH,2005,1616.6,569.8,108.5,1
+kakheti,Kakheti,NH,2006,1791.7,562.8,221.4,13
+kakheti,Kakheti,NH,2007,1712.7,459.5,90.2,0
+kakheti,Kakheti,NH,2008,1790.2,390.7,101.9,0
+kakheti,Kakheti,NH,2009,1618,411.4,165.8,0
+kakheti,Kakheti,NH,2010,1960.9,474.5,202.1,3
+kakheti,Kakheti,NH,2011,1670.9,477.4,72.3,7
+kakheti,Kakheti,NH,2012,2082.7,329.4,89.3,0
+kakheti,Kakheti,NH,2013,1704.7,395.9,67.6,0
+kakheti,Kakheti,NH,2014,1959.9,391.6,167.8,1
+kakheti,Kakheti,NH,2015,1838.1,592.0,194.1,5
+kakheti,Kakheti,NH,2016,1801.8,405.0,143.9,0
+kakheti,Kakheti,NH,2017,1843.6,397.6,138.8,5
+kakheti,Kakheti,NH,2018,1846.3,407.8,60.9,5
+kakheti,Kakheti,NH,2019,1892.5,337.8,85.6,0
+kakheti,Kakheti,NH,2020,1792.5,387.4,67.2,1
+kakheti,Kakheti,NH,2021,1784.5,420.6,178.8,0
+kakheti,Kakheti,NH,2022,1848.0,331.9,114.8,2
+kakheti,Kakheti,NH,2023,1733.4,462.3,104.2,2
+kakheti,Kakheti,NH,2024,1783.8,471.5,126.7,0
+maipo,Maipo Valley,SH,1995,2104,188.8,50.2,0
+maipo,Maipo Valley,SH,1996,1939.3,210.1,69.8,0
+maipo,Maipo Valley,SH,1997,2213.4,156.6,28.5,0
+maipo,Maipo Valley,SH,1998,1914.4,382.3,74,1
+maipo,Maipo Valley,SH,1999,2037.3,121,57.5,0
+maipo,Maipo Valley,SH,2000,1998.5,214.4,27.3,0
+maipo,Maipo Valley,SH,2001,1994.4,231.7,76.3,0
+maipo,Maipo Valley,SH,2002,2015.1,176.5,65.6,0
+maipo,Maipo Valley,SH,2003,1964.2,178.4,22.9,0
+maipo,Maipo Valley,SH,2004,2036.8,221,99.5,0
+maipo,Maipo Valley,SH,2005,1866.2,300.9,53.9,0
+maipo,Maipo Valley,SH,2006,1986,188.6,19.1,0
+maipo,Maipo Valley,SH,2007,1936.7,279.9,60.4,0
+maipo,Maipo Valley,SH,2008,1955,190.3,69.9,0
+maipo,Maipo Valley,SH,2009,2123.7,83.3,5.7,0
+maipo,Maipo Valley,SH,2010,1976.6,123,13,0
+maipo,Maipo Valley,SH,2011,1801.6,245,30.2,0
+maipo,Maipo Valley,SH,2012,2074.7,175.8,33.6,0
+maipo,Maipo Valley,SH,2013,1878.8,286.2,26.8,0
+maipo,Maipo Valley,SH,2014,1925.4,146.2,26.4,0
+maipo,Maipo Valley,SH,2015,2142.0,127.8,11.8,0
+maipo,Maipo Valley,SH,2016,1939.5,518.2,237.0,0
+maipo,Maipo Valley,SH,2017,2073.4,338.6,63.3,1
+maipo,Maipo Valley,SH,2018,2022.3,181.5,21.0,0
+maipo,Maipo Valley,SH,2019,2078.4,158.8,11.7,1
+maipo,Maipo Valley,SH,2020,2282.5,108.1,19.9,0
+maipo,Maipo Valley,SH,2021,2008.3,145.7,28.9,0
+maipo,Maipo Valley,SH,2022,1985.9,139.5,52.9,0
+maipo,Maipo Valley,SH,2023,2179.4,164.3,39.3,0
+maipo,Maipo Valley,SH,2024,2091.1,190.2,30.4,0
+marlborough,Marlborough,SH,1995,1182.6,600.1,218.8,0
+marlborough,Marlborough,SH,1996,1229.2,464.6,132.3,0
+marlborough,Marlborough,SH,1997,1083.6,517.8,133,0
+marlborough,Marlborough,SH,1998,1468.8,278.6,69.8,0
+marlborough,Marlborough,SH,1999,1324.9,496,125.8,0
+marlborough,Marlborough,SH,2000,1230.5,537.4,155.1,0
+marlborough,Marlborough,SH,2001,1270.7,235.5,52.2,0
+marlborough,Marlborough,SH,2002,1314.8,511.9,26.1,0
+marlborough,Marlborough,SH,2003,1218.4,294.6,43.8,0
+marlborough,Marlborough,SH,2004,1238,530.4,83.9,0
+marlborough,Marlborough,SH,2005,1227.7,500.6,129.2,0
+marlborough,Marlborough,SH,2006,1326.6,378.4,121.8,0
+marlborough,Marlborough,SH,2007,1250.4,453.6,89.1,0
+marlborough,Marlborough,SH,2008,1390,463.1,165.3,0
+marlborough,Marlborough,SH,2009,1268.9,484.1,62.2,0
+marlborough,Marlborough,SH,2010,1284.4,342.9,43.1,0
+marlborough,Marlborough,SH,2011,1324.3,424.9,150.9,0
+marlborough,Marlborough,SH,2012,1128.1,640.1,125.1,0
+marlborough,Marlborough,SH,2013,1304,449.4,163.6,0
+marlborough,Marlborough,SH,2014,1328.1,579.1,257.5,0
+marlborough,Marlborough,SH,2015,1329.4,333.7,145.1,0
+marlborough,Marlborough,SH,2016,1408.0,352.9,78.6,0
+marlborough,Marlborough,SH,2017,1308.6,697.3,292.2,0
+marlborough,Marlborough,SH,2018,1476.9,569.6,159.7,0
+marlborough,Marlborough,SH,2019,1410.5,454.9,152.2,0
+marlborough,Marlborough,SH,2020,1333.4,373.8,68.2,0
+marlborough,Marlborough,SH,2021,1315.5,417.3,129.2,0
+marlborough,Marlborough,SH,2022,1411.8,576.1,78.6,0
+marlborough,Marlborough,SH,2023,1354.3,549.5,160.2,0
+marlborough,Marlborough,SH,2024,1353.2,314.4,121.7,0
+mendoza,Mendoza,SH,1995,2021.2,1039.2,160.6,0
+mendoza,Mendoza,SH,1996,1961.3,999,292.8,0
+mendoza,Mendoza,SH,1997,2045.4,1149.8,292.6,0
+mendoza,Mendoza,SH,1998,1723.6,1527.9,381.3,0
+mendoza,Mendoza,SH,1999,1907.3,1027.1,349.8,0
+mendoza,Mendoza,SH,2000,1781.1,1448.8,320.4,0
+mendoza,Mendoza,SH,2001,2001.6,973.7,299.9,0
+mendoza,Mendoza,SH,2002,1861.6,1110.3,277.7,0
+mendoza,Mendoza,SH,2003,2032.4,944.1,189.2,1
+mendoza,Mendoza,SH,2004,2166.1,722.2,266.8,0
+mendoza,Mendoza,SH,2005,1822.2,1014,253.7,0
+mendoza,Mendoza,SH,2006,2055.2,776.8,213.1,1
+mendoza,Mendoza,SH,2007,2031.7,935.7,322.2,0
+mendoza,Mendoza,SH,2008,2019.7,739.1,174,0
+mendoza,Mendoza,SH,2009,2186.3,666.1,153.4,0
+mendoza,Mendoza,SH,2010,2111.3,752.3,125.1,0
+mendoza,Mendoza,SH,2011,1933.6,767.6,113.1,0
+mendoza,Mendoza,SH,2012,2146.7,755.8,152.9,1
+mendoza,Mendoza,SH,2013,2023.1,755.6,174.6,0
+mendoza,Mendoza,SH,2014,2040.6,755.9,251.7,4
+mendoza,Mendoza,SH,2015,2097.1,979.2,276.6,0
+mendoza,Mendoza,SH,2016,1752.8,1725.9,355.6,0
+mendoza,Mendoza,SH,2017,2119.1,912.1,305.5,1
+mendoza,Mendoza,SH,2018,2137.4,722.9,57.4,0
+mendoza,Mendoza,SH,2019,2012.5,864.1,133.0,0
+mendoza,Mendoza,SH,2020,2249.5,710.1,160.4,0
+mendoza,Mendoza,SH,2021,2046.1,761.1,235.1,0
+mendoza,Mendoza,SH,2022,2047.2,702.4,46.2,0
+mendoza,Mendoza,SH,2023,2246.1,629.4,126.7,0
+mendoza,Mendoza,SH,2024,2213.6,930.8,147.2,0
+mosel,Mosel,NH,1995,997,428.3,112.3,0
+mosel,Mosel,NH,1996,701.2,384.4,108.4,0
+mosel,Mosel,NH,1997,934,425.3,80.8,0
+mosel,Mosel,NH,1998,855.2,591,267.9,0
+mosel,Mosel,NH,1999,1010.2,403.9,118,0
+mosel,Mosel,NH,2000,904.9,583.4,169.7,0
+mosel,Mosel,NH,2001,943.4,413.9,112.6,0
+mosel,Mosel,NH,2002,907,443.2,128.5,0
+mosel,Mosel,NH,2003,1170.5,412.3,119.5,2
+mosel,Mosel,NH,2004,881.9,426.2,73.5,0
+mosel,Mosel,NH,2005,1022.2,411.8,86.5,0
+mosel,Mosel,NH,2006,1148.4,445.8,115.7,0
+mosel,Mosel,NH,2007,928.6,480.2,82.1,0
+mosel,Mosel,NH,2008,889.3,450.8,123.5,0
+mosel,Mosel,NH,2009,988.4,409.4,84.3,0
+mosel,Mosel,NH,2010,878.7,482.2,117.1,0
+mosel,Mosel,NH,2011,990.4,336.1,48.5,0
+mosel,Mosel,NH,2012,893.4,584.1,161,0
+mosel,Mosel,NH,2013,905,589.4,184.6,0
+mosel,Mosel,NH,2014,994,518.9,118.1,0
+mosel,Mosel,NH,2015,936.6,375.4,141.1,0
+mosel,Mosel,NH,2016,1003.0,502.4,92.1,0
+mosel,Mosel,NH,2017,1018.1,412.9,115.3,0
+mosel,Mosel,NH,2018,1304.0,296.7,52.9,0
+mosel,Mosel,NH,2019,1056.9,465.5,150.2,2
+mosel,Mosel,NH,2020,1068.4,338.5,124.2,0
+mosel,Mosel,NH,2021,882.8,582.9,108.2,0
+mosel,Mosel,NH,2022,1231.7,502.8,224.8,0
+mosel,Mosel,NH,2023,1175.0,537.6,164.2,0
+mosel,Mosel,NH,2024,1110.9,721.8,196.9,0
+napa,Napa Valley,NH,1995,2325.2,122.4,0,25
+napa,Napa Valley,NH,1996,2532.8,158.8,28.6,24
+napa,Napa Valley,NH,1997,2532.7,83,39.6,17
+napa,Napa Valley,NH,1998,2185.9,195,28.6,31
+napa,Napa Valley,NH,1999,2271.1,79.4,20,17
+napa,Napa Valley,NH,2000,2348.3,172.9,72.8,19
+napa,Napa Valley,NH,2001,2479.1,62.5,31.6,11
+napa,Napa Valley,NH,2002,2375.8,27.9,1.1,25
+napa,Napa Valley,NH,2003,2398.9,140.2,1.2,28
+napa,Napa Valley,NH,2004,2411.4,102.7,88,11
+napa,Napa Valley,NH,2005,2266.6,151.8,5.9,17
+napa,Napa Valley,NH,2006,2395.8,208,8.8,15
+napa,Napa Valley,NH,2007,2280.2,108.9,55,14
+napa,Napa Valley,NH,2008,2397.9,40.5,25.9,17
+napa,Napa Valley,NH,2009,2347.8,154,95.9,27
+napa,Napa Valley,NH,2010,2191,232.8,98,17
+napa,Napa Valley,NH,2011,2224.2,135.9,39.1,13
+napa,Napa Valley,NH,2012,2286.8,80.2,23.1,10
+napa,Napa Valley,NH,2013,2435.3,53.9,13.4,12
+napa,Napa Valley,NH,2014,2552.4,63.7,33.4,13
+napa,Napa Valley,NH,2015,2515.5,53.7,11.6,21
+napa,Napa Valley,NH,2016,2425.4,198.6,138.1,18
+napa,Napa Valley,NH,2017,2665.3,82.8,8.2,26
+napa,Napa Valley,NH,2018,2476.5,86.1,17.0,10
+napa,Napa Valley,NH,2019,2584.7,98.8,1.6,28
+napa,Napa Valley,NH,2020,2810.8,55.7,0.0,28
+napa,Napa Valley,NH,2021,2526.4,172.2,164.4,19
+napa,Napa Valley,NH,2022,2631.5,88.1,40.4,29
+napa,Napa Valley,NH,2023,2430.7,50.9,14.6,30
+napa,Napa Valley,NH,2024,2747.3,68.6,5.8,36
+pfalz,Pfalz,NH,1995,1233.7,459,131.7,0
+pfalz,Pfalz,NH,1996,987.4,392.2,94.8,0
+pfalz,Pfalz,NH,1997,1258.3,365.4,83.4,0
+pfalz,Pfalz,NH,1998,1179.2,563.3,256.4,2
+pfalz,Pfalz,NH,1999,1283.2,450,102.7,0
+pfalz,Pfalz,NH,2000,1219.6,504.8,156.3,0
+pfalz,Pfalz,NH,2001,1247.6,420.1,137.1,0
+pfalz,Pfalz,NH,2002,1203.9,448.9,129.3,0
+pfalz,Pfalz,NH,2003,1616.4,296.3,91.6,12
+pfalz,Pfalz,NH,2004,1244.5,381.4,102.2,0
+pfalz,Pfalz,NH,2005,1348,394.1,106.8,0
+pfalz,Pfalz,NH,2006,1490.7,497.7,162.9,3
+pfalz,Pfalz,NH,2007,1269,407.8,67.6,0
+pfalz,Pfalz,NH,2008,1229.6,409.8,114.9,0
+pfalz,Pfalz,NH,2009,1348.7,429.8,76.1,1
+pfalz,Pfalz,NH,2010,1138.9,532.5,119.9,1
+pfalz,Pfalz,NH,2011,1358.3,358.5,50.6,0
+pfalz,Pfalz,NH,2012,1274.9,457.9,102.4,1
+pfalz,Pfalz,NH,2013,1210.1,573.7,184,2
+pfalz,Pfalz,NH,2014,1302,458.8,104,0
+pfalz,Pfalz,NH,2015,1372.5,310.1,122.6,9
+pfalz,Pfalz,NH,2016,1299.6,489.1,93.5,0
+pfalz,Pfalz,NH,2017,1346.8,436.4,114.9,0
+pfalz,Pfalz,NH,2018,1727.5,217.6,31.1,1
+pfalz,Pfalz,NH,2019,1468.9,420.6,138.6,3
+pfalz,Pfalz,NH,2020,1452.0,291.7,97.4,4
+pfalz,Pfalz,NH,2021,1172.5,513.2,81.1,0
+pfalz,Pfalz,NH,2022,1575.8,524.1,279.3,2
+pfalz,Pfalz,NH,2023,1545.8,485.6,127.8,1
+pfalz,Pfalz,NH,2024,1426.6,556.1,144.5,0
+piemonte,Piedmont,NH,1995,1729.3,708,256.8,0
+piemonte,Piedmont,NH,1996,1647.6,734.6,370.4,0
+piemonte,Piedmont,NH,1997,1887.1,368.1,89,0
+piemonte,Piedmont,NH,1998,1934.2,563.1,193.7,0
+piemonte,Piedmont,NH,1999,1953,654.1,236.6,0
+piemonte,Piedmont,NH,2000,1890.8,821.2,317.1,0
+piemonte,Piedmont,NH,2001,1952.7,432.6,140.5,0
+piemonte,Piedmont,NH,2002,1724.4,901.8,197.7,0
+piemonte,Piedmont,NH,2003,2160.9,357.2,118.8,3
+piemonte,Piedmont,NH,2004,1844.9,480.7,144.3,0
+piemonte,Piedmont,NH,2005,1876,603.2,260,0
+piemonte,Piedmont,NH,2006,1984.8,488.7,330,0
+piemonte,Piedmont,NH,2007,1909.3,506.6,120.4,0
+piemonte,Piedmont,NH,2008,1846.9,628.8,130.6,0
+piemonte,Piedmont,NH,2009,2035.6,674.5,183.9,0
+piemonte,Piedmont,NH,2010,1780.5,698.5,223.5,0
+piemonte,Piedmont,NH,2011,2078.3,436.2,113.2,0
+piemonte,Piedmont,NH,2012,1959.7,675.2,300.8,0
+piemonte,Piedmont,NH,2013,1871.4,737.8,171.5,0
+piemonte,Piedmont,NH,2014,1869.5,636.9,117.2,0
+piemonte,Piedmont,NH,2015,1972.8,703.9,227.5,0
+piemonte,Piedmont,NH,2016,1928.0,477.5,168.5,0
+piemonte,Piedmont,NH,2017,2156.7,294.0,88.0,4
+piemonte,Piedmont,NH,2018,2099.2,947.6,303.1,0
+piemonte,Piedmont,NH,2019,2006.6,757.9,277.1,0
+piemonte,Piedmont,NH,2020,1959.0,618.4,186.9,0
+piemonte,Piedmont,NH,2021,1984.0,405.6,106.8,1
+piemonte,Piedmont,NH,2022,2400.1,498.9,91.6,1
+piemonte,Piedmont,NH,2023,2246.5,709.7,108.8,5
+piemonte,Piedmont,NH,2024,1924.2,919.7,403.3,0
+provence,Provence,NH,1995,1879.5,447.7,111.5,0
+provence,Provence,NH,1996,1763.1,495.7,209.2,0
+provence,Provence,NH,1997,1996.1,264.9,47.4,0
+provence,Provence,NH,1998,1989.1,469.3,164.9,3
+provence,Provence,NH,1999,2120.1,439.5,249.6,0
+provence,Provence,NH,2000,2071.5,586.5,308,1
+provence,Provence,NH,2001,2098.1,295.7,108.2,0
+provence,Provence,NH,2002,2011.8,512.5,112.5,0
+provence,Provence,NH,2003,2308.7,358.4,194.2,9
+provence,Provence,NH,2004,2152.3,363.3,183.9,1
+provence,Provence,NH,2005,2172.3,380.3,180.7,0
+provence,Provence,NH,2006,2296.2,266.2,146.8,0
+provence,Provence,NH,2007,2158.5,262.5,43.9,3
+provence,Provence,NH,2008,2039,435.3,126.4,1
+provence,Provence,NH,2009,2162.3,407.8,151.2,1
+provence,Provence,NH,2010,1944,503.1,194.9,0
+provence,Provence,NH,2011,2109.2,374.8,132.2,0
+provence,Provence,NH,2012,2160.1,436.6,170.5,0
+provence,Provence,NH,2013,2061.3,469.8,115.5,0
+provence,Provence,NH,2014,2142.6,350.6,123.9,0
+provence,Provence,NH,2015,2211.7,366.6,177.4,3
+provence,Provence,NH,2016,2230.9,267.2,120.5,0
+provence,Provence,NH,2017,2292.3,155.5,35.1,4
+provence,Provence,NH,2018,2343.0,661.1,263.4,0
+provence,Provence,NH,2019,2250.7,452.9,212.0,0
+provence,Provence,NH,2020,2213.3,327.2,129.2,3
+provence,Provence,NH,2021,2173.5,348.8,89.4,5
+provence,Provence,NH,2022,2549.6,367.4,131.1,10
+provence,Provence,NH,2023,2429.3,542.7,177.5,12
+provence,Provence,NH,2024,2355.0,513.6,307.4,33
+rhone,Rhône Valley,NH,1995,1866.3,372.6,163.5,3
+rhone,Rhône Valley,NH,1996,1655.4,467.4,122.2,0
+rhone,Rhône Valley,NH,1997,1882.3,369.3,69.2,0
+rhone,Rhône Valley,NH,1998,1846.1,496.3,136.7,5
+rhone,Rhône Valley,NH,1999,1981,634.5,371,0
+rhone,Rhône Valley,NH,2000,1901.3,651.6,321.2,2
+rhone,Rhône Valley,NH,2001,1962.4,514.7,283.4,3
+rhone,Rhône Valley,NH,2002,1826.6,542,252.6,0
+rhone,Rhône Valley,NH,2003,2255.4,517,290.6,19
+rhone,Rhône Valley,NH,2004,2003.2,494.6,268.9,4
+rhone,Rhône Valley,NH,2005,2053.3,367.1,148.6,2
+rhone,Rhône Valley,NH,2006,2174.5,418.3,243.2,11
+rhone,Rhône Valley,NH,2007,1960.9,306.9,55.7,2
+rhone,Rhône Valley,NH,2008,1781.2,716.7,271.9,0
+rhone,Rhône Valley,NH,2009,2158.3,388.8,126.1,8
+rhone,Rhône Valley,NH,2010,1865.1,458.6,208.7,5
+rhone,Rhône Valley,NH,2011,2092.1,327.1,112.9,5
+rhone,Rhône Valley,NH,2012,2071.3,505.3,184,9
+rhone,Rhône Valley,NH,2013,1855.8,670.6,201,1
+rhone,Rhône Valley,NH,2014,2020.7,411.8,180.2,0
+rhone,Rhône Valley,NH,2015,2110.6,505.1,289.9,16
+rhone,Rhône Valley,NH,2016,1973.6,437.4,127.1,1
+rhone,Rhône Valley,NH,2017,2146.0,217.8,19.6,10
+rhone,Rhône Valley,NH,2018,2237.5,537.5,150.0,7
+rhone,Rhône Valley,NH,2019,2164.3,496.5,258.2,10
+rhone,Rhône Valley,NH,2020,2115.2,401.3,142.8,11
+rhone,Rhône Valley,NH,2021,1893.6,593.9,248.7,2
+rhone,Rhône Valley,NH,2022,2472.4,463.4,265.5,23
+rhone,Rhône Valley,NH,2023,2363.2,427.9,232.0,19
+rhone,Rhône Valley,NH,2024,2022.7,676.5,355.2,10
+ribera,Ribera del Duero,NH,1995,1724,192,51.4,5
+ribera,Ribera del Duero,NH,1996,1445.4,224.8,46.3,1
+ribera,Ribera del Duero,NH,1997,1620.3,372.4,69.1,0
+ribera,Ribera del Duero,NH,1998,1540.3,291,64.7,5
+ribera,Ribera del Duero,NH,1999,1661.4,328.8,153.6,2
+ribera,Ribera del Duero,NH,2000,1559.3,297.6,64.6,4
+ribera,Ribera del Duero,NH,2001,1647.8,191.1,75.4,2
+ribera,Ribera del Duero,NH,2002,1575.3,301.9,142.8,2
+ribera,Ribera del Duero,NH,2003,1827.1,316.7,153.9,14
+ribera,Ribera del Duero,NH,2004,1600.5,224.5,79.7,1
+ribera,Ribera del Duero,NH,2005,1807.3,214.2,122.7,7
+ribera,Ribera del Duero,NH,2006,1883.3,293.7,133.8,6
+ribera,Ribera del Duero,NH,2007,1473.3,284,74,3
+ribera,Ribera del Duero,NH,2008,1462.3,401.8,83.7,5
+ribera,Ribera del Duero,NH,2009,1792.1,202.2,66.3,4
+ribera,Ribera del Duero,NH,2010,1541,305.8,93.2,1
+ribera,Ribera del Duero,NH,2011,1846.3,155.5,19.6,4
+ribera,Ribera del Duero,NH,2012,1683,295.7,89.3,6
+ribera,Ribera del Duero,NH,2013,1504.2,343.1,170.2,4
+ribera,Ribera del Duero,NH,2014,1762,219.8,79,3
+ribera,Ribera del Duero,NH,2015,1806.0,223.1,75.8,8
+ribera,Ribera del Duero,NH,2016,1710.1,236.1,61.9,10
+ribera,Ribera del Duero,NH,2017,2019.4,144.4,11.2,8
+ribera,Ribera del Duero,NH,2018,1798.5,291.0,58.7,5
+ribera,Ribera del Duero,NH,2019,1806.4,299.4,104.1,10
+ribera,Ribera del Duero,NH,2020,1646.7,394.9,131.9,8
+ribera,Ribera del Duero,NH,2021,1610.1,255.1,88.7,8
+ribera,Ribera del Duero,NH,2022,2009.7,197.7,79.0,21
+ribera,Ribera del Duero,NH,2023,1839.8,315.5,185.5,7
+ribera,Ribera del Duero,NH,2024,1632.6,312.6,136.2,13
+rioja,Rioja,NH,1995,1767.7,171.1,32.2,5
+rioja,Rioja,NH,1996,1567.1,349.5,83.9,2
+rioja,Rioja,NH,1997,1798.6,376.2,52.6,0
+rioja,Rioja,NH,1998,1643.9,285.3,111.7,8
+rioja,Rioja,NH,1999,1765.8,336.7,130.6,2
+rioja,Rioja,NH,2000,1695.5,326,100.7,1
+rioja,Rioja,NH,2001,1704.9,217.9,49.6,1
+rioja,Rioja,NH,2002,1551,348.6,77.7,0
+rioja,Rioja,NH,2003,1967.9,328.1,133.4,13
+rioja,Rioja,NH,2004,1731.8,296.7,79.6,1
+rioja,Rioja,NH,2005,1831.2,294.3,106.9,1
+rioja,Rioja,NH,2006,1987.3,281.4,87.1,5
+rioja,Rioja,NH,2007,1644.5,277.2,62.1,6
+rioja,Rioja,NH,2008,1606.6,459.6,109.6,2
+rioja,Rioja,NH,2009,1831.3,276.9,70.2,8
+rioja,Rioja,NH,2010,1643.4,270.3,71.2,4
+rioja,Rioja,NH,2011,1938.5,201.6,40.1,3
+rioja,Rioja,NH,2012,1817,365.3,121.8,8
+rioja,Rioja,NH,2013,1620.3,350.2,66.8,3
+rioja,Rioja,NH,2014,1941.4,211.3,52.1,5
+rioja,Rioja,NH,2015,1804.8,269.5,70.9,6
+rioja,Rioja,NH,2016,1792.4,209.3,45.4,9
+rioja,Rioja,NH,2017,1996.7,206.4,49.5,12
+rioja,Rioja,NH,2018,1835.1,401.7,94.2,2
+rioja,Rioja,NH,2019,1848.8,355.8,92.1,7
+rioja,Rioja,NH,2020,1914.4,299.8,84.8,11
+rioja,Rioja,NH,2021,1787.9,318.6,103.2,9
+rioja,Rioja,NH,2022,2246.5,228.1,55.0,23
+rioja,Rioja,NH,2023,2195.6,348.2,142.7,16
+rioja,Rioja,NH,2024,1881.4,438.2,209.3,17
+sonoma,Sonoma County,NH,1995,2372.8,165,0,25
+sonoma,Sonoma County,NH,1996,2625.2,183.1,30.7,38
+sonoma,Sonoma County,NH,1997,2522.6,112.7,62.2,12
+sonoma,Sonoma County,NH,1998,2252.8,229.5,28.3,32
+sonoma,Sonoma County,NH,1999,2380.9,96.2,27.5,16
+sonoma,Sonoma County,NH,2000,2449.9,201.4,85.1,22
+sonoma,Sonoma County,NH,2001,2605.2,73.6,37.1,16
+sonoma,Sonoma County,NH,2002,2511.3,38,1.1,29
+sonoma,Sonoma County,NH,2003,2500.8,184.6,1.7,31
+sonoma,Sonoma County,NH,2004,2485,135.2,107.3,12
+sonoma,Sonoma County,NH,2005,2335,192.6,11.4,21
+sonoma,Sonoma County,NH,2006,2524.8,223.8,8,19
+sonoma,Sonoma County,NH,2007,2315.2,132.3,66.7,15
+sonoma,Sonoma County,NH,2008,2481.4,51.9,35.1,18
+sonoma,Sonoma County,NH,2009,2445.6,170.5,95,22
+sonoma,Sonoma County,NH,2010,2246.6,293.2,126.9,18
+sonoma,Sonoma County,NH,2011,2318.5,165.5,50.1,13
+sonoma,Sonoma County,NH,2012,2380.5,105.3,33.6,13
+sonoma,Sonoma County,NH,2013,2482.2,71.8,21.2,11
+sonoma,Sonoma County,NH,2014,2624.4,76.1,44.3,13
+sonoma,Sonoma County,NH,2015,2590.5,74.3,17.0,19
+sonoma,Sonoma County,NH,2016,2528.4,226.1,155.2,15
+sonoma,Sonoma County,NH,2017,2739.8,109.6,12.0,31
+sonoma,Sonoma County,NH,2018,2570.9,107.3,30.1,20
+sonoma,Sonoma County,NH,2019,2620.6,125.7,2.9,27
+sonoma,Sonoma County,NH,2020,2854.1,78.4,0.1,26
+sonoma,Sonoma County,NH,2021,2666.8,190.9,181.3,32
+sonoma,Sonoma County,NH,2022,2666.7,113.3,47.2,34
+sonoma,Sonoma County,NH,2023,2569.3,74.4,22.9,27
+sonoma,Sonoma County,NH,2024,2856.5,76.5,7.9,40
+toscana,Tuscany,NH,1995,1347.5,446.8,181.8,0
+toscana,Tuscany,NH,1996,1334.3,640.3,286.1,0
+toscana,Tuscany,NH,1997,1505,450.9,125,0
+toscana,Tuscany,NH,1998,1585.2,524.8,298.3,0
+toscana,Tuscany,NH,1999,1686.5,489.1,223.8,0
+toscana,Tuscany,NH,2000,1640.1,437.3,190.1,0
+toscana,Tuscany,NH,2001,1525.3,464.8,195.8,0
+toscana,Tuscany,NH,2002,1507.3,609.3,185.8,0
+toscana,Tuscany,NH,2003,1941,325.2,198.7,0
+toscana,Tuscany,NH,2004,1569.1,493.1,247.4,0
+toscana,Tuscany,NH,2005,1532.8,454.4,225.9,0
+toscana,Tuscany,NH,2006,1651.4,316.9,149.9,0
+toscana,Tuscany,NH,2007,1550.2,342.6,151.5,0
+toscana,Tuscany,NH,2008,1515,497.5,144.5,0
+toscana,Tuscany,NH,2009,1745.5,370,135,0
+toscana,Tuscany,NH,2010,1486,664.3,221.9,0
+toscana,Tuscany,NH,2011,1739.6,249.6,91.6,0
+toscana,Tuscany,NH,2012,1763.8,480.8,213.4,0
+toscana,Tuscany,NH,2013,1674.9,504.9,260.3,0
+toscana,Tuscany,NH,2014,1526.2,635,221.6,0
+toscana,Tuscany,NH,2015,1741.2,490.5,260.9,0
+toscana,Tuscany,NH,2016,1641.7,457.9,201.1,0
+toscana,Tuscany,NH,2017,1706.8,334.5,173.2,1
+toscana,Tuscany,NH,2018,1861.4,462.8,154.1,0
+toscana,Tuscany,NH,2019,1743.2,517.7,154.4,0
+toscana,Tuscany,NH,2020,1686.8,523.1,244.5,0
+toscana,Tuscany,NH,2021,1649.2,389.8,130.1,0
+toscana,Tuscany,NH,2022,1917.9,468.9,223.7,0
+toscana,Tuscany,NH,2023,1943.3,485.6,187.9,2
+toscana,Tuscany,NH,2024,1817.3,654.3,368.9,3
+veneto,Veneto,NH,1995,1817,721.6,138.3,0
+veneto,Veneto,NH,1996,1853.9,661.4,220.9,0
+veneto,Veneto,NH,1997,1974.3,510.2,33.4,0
+veneto,Veneto,NH,1998,2031.7,791.5,368.3,1
+veneto,Veneto,NH,1999,2046.6,699.7,258.2,0
+veneto,Veneto,NH,2000,2104.2,725.3,345.5,0
+veneto,Veneto,NH,2001,2039.3,519.4,162.8,0
+veneto,Veneto,NH,2002,1899.9,1011.5,172.9,0
+veneto,Veneto,NH,2003,2283.9,443.7,153.6,5
+veneto,Veneto,NH,2004,1953.9,592.6,182.2,0
+veneto,Veneto,NH,2005,1919.4,845.2,274.4,0
+veneto,Veneto,NH,2006,2125.3,523.2,176.2,0
+veneto,Veneto,NH,2007,2125,580.4,169.5,2
+veneto,Veneto,NH,2008,2075.6,704.1,175.1,0
+veneto,Veneto,NH,2009,2237.1,537.2,127.9,0
+veneto,Veneto,NH,2010,1924.8,896.3,293.8,0
+veneto,Veneto,NH,2011,2228.5,630.3,254,2
+veneto,Veneto,NH,2012,2218.2,700.5,233.6,3
+veneto,Veneto,NH,2013,2051.2,807.7,186.8,4
+veneto,Veneto,NH,2014,2018.2,752.3,96.1,0
+veneto,Veneto,NH,2015,2280.2,548.8,228.0,8
+veneto,Veneto,NH,2016,2089.7,698.6,161.5,0
+veneto,Veneto,NH,2017,2183.7,663.0,213.3,5
+veneto,Veneto,NH,2018,2343.0,723.5,187.3,0
+veneto,Veneto,NH,2019,2217.4,825.8,194.2,2
+veneto,Veneto,NH,2020,2115.2,878.1,301.3,0
+veneto,Veneto,NH,2021,2011.5,655.6,125.4,0
+veneto,Veneto,NH,2022,2391.9,483.9,109.7,4
+veneto,Veneto,NH,2023,2314.3,765.8,198.2,4
+veneto,Veneto,NH,2024,2225.0,1138.1,457.3,0

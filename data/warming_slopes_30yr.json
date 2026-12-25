@@ -1,0 +1,128 @@
+[
+  {
+    "region": "provence",
+    "name": "Provence",
+    "seasons": 30,
+    "gdd_per_decade": 136.4
+  },
+  {
+    "region": "rhone",
+    "name": "Rhône Valley",
+    "seasons": 30,
+    "gdd_per_decade": 117.8
+  },
+  {
+    "region": "toscana",
+    "name": "Tuscany",
+    "seasons": 30,
+    "gdd_per_decade": 116.0
+  },
+  {
+    "region": "veneto",
+    "name": "Veneto",
+    "seasons": 30,
+    "gdd_per_decade": 109.7
+  },
+  {
+    "region": "rioja",
+    "name": "Rioja",
+    "seasons": 30,
+    "gdd_per_decade": 107.5
+  },
+  {
+    "region": "kakheti",
+    "name": "Kakheti",
+    "seasons": 30,
+    "gdd_per_decade": 103.3
+  },
+  {
+    "region": "piemonte",
+    "name": "Piedmont",
+    "seasons": 30,
+    "gdd_per_decade": 100.8
+  },
+  {
+    "region": "champagne",
+    "name": "Champagne",
+    "seasons": 30,
+    "gdd_per_decade": 100.7
+  },
+  {
+    "region": "sonoma",
+    "name": "Sonoma County",
+    "seasons": 30,
+    "gdd_per_decade": 100.4
+  },
+  {
+    "region": "napa",
+    "name": "Napa Valley",
+    "seasons": 30,
+    "gdd_per_decade": 97.0
+  },
+  {
+    "region": "pfalz",
+    "name": "Pfalz",
+    "seasons": 30,
+    "gdd_per_decade": 93.8
+  },
+  {
+    "region": "bourgogne",
+    "name": "Burgundy",
+    "seasons": 30,
+    "gdd_per_decade": 88.1
+  },
+  {
+    "region": "mendoza",
+    "name": "Mendoza",
+    "seasons": 30,
+    "gdd_per_decade": 80.3
+  },
+  {
+    "region": "ribera",
+    "name": "Ribera del Duero",
+    "seasons": 30,
+    "gdd_per_decade": 72.5
+  },
+  {
+    "region": "mosel",
+    "name": "Mosel",
+    "seasons": 30,
+    "gdd_per_decade": 72.4
+  },
+  {
+    "region": "douro",
+    "name": "Douro",
+    "seasons": 30,
+    "gdd_per_decade": 66.6
+  },
+  {
+    "region": "barossa",
+    "name": "Barossa Valley",
+    "seasons": 30,
+    "gdd_per_decade": 60.5
+  },
+  {
+    "region": "bordeaux",
+    "name": "Bordeaux",
+    "seasons": 30,
+    "gdd_per_decade": 56.0
+  },
+  {
+    "region": "marlborough",
+    "name": "Marlborough",
+    "seasons": 30,
+    "gdd_per_decade": 52.1
+  },
+  {
+    "region": "jerez",
+    "name": "Jerez",
+    "seasons": 30,
+    "gdd_per_decade": 47.1
+  },
+  {
+    "region": "maipo",
+    "name": "Maipo Valley",
+    "seasons": 30,
+    "gdd_per_decade": 25.1
+  }
+]
