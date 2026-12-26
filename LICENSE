@@ -1,3 +1,7 @@
 Dataset and figures © Flavoria, licensed under Creative Commons Attribution 4.0 International.
 https://creativecommons.org/licenses/by/4.0/
-Attribution: Flavoria (https://flavoria.org/), derived from Copernicus/ECMWF ERA5 via Open-Meteo. Indicate changes.
+Attribution: Flavoria (https://flavoria.org/), derived from Copernicus/ECMWF ERA5-Land and ERA5 via the Climate Data Store. Indicate changes.
+
+Temperature https://doi.org/10.24381/ee82e357
+Precipitation https://doi.org/10.24381/1cf1ad76
+Modifications include unit conversion, aggregation, and statistical analysis.

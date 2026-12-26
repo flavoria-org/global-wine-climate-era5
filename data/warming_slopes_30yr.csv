@@ -1,22 +1,22 @@
-region,name,seasons,gdd_per_decade
-provence,Provence,30,136.4
-rhone,Rhône Valley,30,117.8
-toscana,Tuscany,30,116.0
-veneto,Veneto,30,109.7
-rioja,Rioja,30,107.5
-kakheti,Kakheti,30,103.3
-piemonte,Piedmont,30,100.8
-champagne,Champagne,30,100.7
-sonoma,Sonoma County,30,100.4
-napa,Napa Valley,30,97.0
-pfalz,Pfalz,30,93.8
-bourgogne,Burgundy,30,88.1
-mendoza,Mendoza,30,80.3
-ribera,Ribera del Duero,30,72.5
-mosel,Mosel,30,72.4
-douro,Douro,30,66.6
-barossa,Barossa Valley,30,60.5
-bordeaux,Bordeaux,30,56.0
-marlborough,Marlborough,30,52.1
-jerez,Jerez,30,47.1
-maipo,Maipo Valley,30,25.1
+region,ols_slope_per_decade,ols_ci95_low,ols_ci95_high,ols_p_value,theil_sen_slope_per_decade,mann_kendall_p_value,significant_at_005_ols,significant_at_005_mk,significance_note
+rhone,138.9,68.8,209.1,0.0004,151.5,0.0005,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+provence,135.3,84.8,185.8,0.0,130.9,0.0,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+bourgogne,124.0,54.1,193.9,0.0011,126.4,0.0029,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+rioja,121.5,58.4,184.7,0.0005,98.0,0.001,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+toscana,119.8,64.3,175.3,0.0001,128.5,0.0004,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+jerez,118.3,67.0,169.6,0.0001,121.2,0.0001,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+pfalz,116.4,55.3,177.6,0.0006,120.1,0.0002,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+veneto,116.0,62.9,169.2,0.0001,118.4,0.0002,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+ribera,114.8,51.7,177.9,0.0009,114.4,0.0067,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+mendoza,113.5,31.5,195.5,0.0084,103.4,0.0048,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+champagne,112.2,55.3,169.1,0.0004,103.6,0.0005,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+piemonte,108.0,49.6,166.5,0.0007,95.9,0.0022,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+mosel,96.5,47.4,145.5,0.0004,96.5,0.0007,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+napa,95.9,35.8,156.1,0.0029,112.8,0.0015,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+douro,89.9,32.1,147.6,0.0035,79.9,0.0113,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+sonoma,86.2,30.0,142.3,0.0039,94.6,0.006,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+bordeaux,80.1,12.6,147.5,0.0217,68.6,0.0353,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+kakheti,78.1,30.7,125.4,0.0022,74.9,0.0092,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+barossa,65.5,2.7,128.3,0.0415,48.3,0.0083,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+marlborough,56.2,16.3,96.0,0.0074,58.3,0.0015,true,true,Significant warming trend (p < 0.05 under both OLS and Mann-Kendall)
+maipo,41.1,-11.6,93.9,0.1214,33.1,0.2535,false,false,Not statistically significant at alpha = 0.05 under either OLS or Mann-Kendall (high interannual variance)

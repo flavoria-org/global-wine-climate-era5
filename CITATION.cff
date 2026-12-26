@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Global Wine Climate, 1995-2024 (Dual-Track ECMWF ERA5-Land & ERA5 Dataset)"
+message: "If you use this dataset or software, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "Flavoria"
+    website: "https://flavoria.org"
+repository-code: "https://github.com/flavoria-org/global-wine-climate-era5"
+url: "https://flavoria.org/en/tools/vintage-matrix/"
+license: CC-BY-4.0
+version: "1.1.0"
+date-released: "2026-12-26"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25643482"
+    description: "Concept DOI (all versions; v1.1.0 dual-track revision pending Zenodo minting)"
+keywords:
+  - viticulture
+  - wine climate
+  - ECMWF ERA5-Land
+  - ECMWF ERA5
+  - growing degree days
+  - climate trends
+abstract: >-
+  Thirty growing seasons (1995-2024) of viticultural climate metrics across 21 classic
+  wine regions using explicit dual-track ECMWF reanalysis via the Climate Data Store: ERA5-Land (0.1 deg)
+  for temperature, growing degree days, and extreme heat days, and ERA5 (0.25 deg) for
+  seasonal and harvest-window precipitation, paired with OLS (95% CI, p-value) and
+  non-parametric Theil-Sen / Mann-Kendall trend diagnostics.
