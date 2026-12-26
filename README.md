@@ -1,5 +1,7 @@
 # Global wine climate, 1995–2024
 
+[![DOI](https://zenodo.org/badge/github/1511927989.svg)](https://doi.org/10.5281/zenodo.25643482)
+
 How much more growing-season heat does Burgundy receive today? Its fitted trend is **+88.1 growing degree days per decade**. The year-to-year swings are wider than the trend line alone suggests. The 2018 growing season accumulated 1,819 degree days, compared with 1,181 in 1996.
 
 ![Burgundy growing-season degree days by vintage, with a fitted linear trend](figures/burgundy-drift.png)
@@ -44,4 +46,4 @@ Select a cell for its climate brief in the [interactive vintage matrix](https://
 
 ## Citation and sources
 
-Flavoria. *Global wine climate, 1995–2024*. Seasonal aggregation, regional trends and figures by [Flavoria](https://flavoria.org/). Contains modified Copernicus Climate Change Service information, delivered via [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api). Neither the European Commission nor ECMWF is responsible for use of these derived data. The dataset and figures are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retain the source credits and identify any changes when reusing them.
+Flavoria (2026). *Global wine climate, 1995–2024* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25643483 (all versions: https://doi.org/10.5281/zenodo.25643482). Seasonal aggregation, regional trends and figures by [Flavoria](https://flavoria.org/). Contains modified Copernicus Climate Change Service information, delivered via [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api). Neither the European Commission nor ECMWF is responsible for use of these derived data. The dataset and figures are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retain the source credits and identify any changes when reusing them.
